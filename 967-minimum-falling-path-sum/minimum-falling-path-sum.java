@@ -48,9 +48,6 @@ class Solution {
             bt(matrix,0,i);
         }
 
-        for(int i=0;i<matrix.length;i++){
-        disp(dp[0]);}
-
         return min(dp[0]);
     }
 }
