@@ -23,6 +23,7 @@ class Solution {
                 cd=diff;m=i;}
 
         }
+        System.gc();
 
         return m;
     }
