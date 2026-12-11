@@ -8,8 +8,10 @@ class Solution(object):
         o=0
 
         for i in s:
-            if i=="1":o+=1
-            else:r+=o
+            if i=="1":
+                o+=1
+            else:
+                r+=o
 
         return r
             
