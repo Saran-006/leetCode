@@ -1,7 +1,7 @@
 class Solution {
 
     public static int toi(String s){
-        System.out.println("s: "+s);
+        // System.out.println("s: "+s);
         long res=0L;
         int sign=1;
         for(int i=0;i<s.length();i++){
@@ -20,7 +20,7 @@ class Solution {
             }
         }
         res=Math.abs(res);
-        System.out.println(res+" "+sign);
+        // System.out.println(res+" "+sign);
         if (sign==-1){res=Math.min((long)Math.pow(2,31),res);}
         if (sign==1){res=Math.min((long)Math.pow(2,31)-1,res);}
 
